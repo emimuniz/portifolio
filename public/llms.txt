@@ -1,0 +1,24 @@
+# Emillyn Muniz
+
+> Software Engineer @ Nubank | Clojure • Datomic • React • TypeScript | Microservices and high-scale platforms. Praia Grande, São Paulo, Brazil.
+
+## Summary
+I'm a Software Engineer at Nubank since 2022, where I build high-scale distributed platforms with Clojure, Datomic, and React. Today I work in the Credit Card product area on the new architecture that helps Nubank's credit card platform expand into new countries, as Nubank grows internationally with its launch in the United States and Nu Global, connecting more than 35 countries across Latin America and Europe. Before that, on the Marketing & Messaging platform team, I helped build Template Studio, part of a notifications system delivering more than 9 billion notifications per month across Brazil, Mexico, and Colombia.
+
+## Experience
+- Nubank, Software Engineer (Sep 2024 to present): Credit Card product area, new architecture for expansion into new countries, platform serving more than 140 million customers across Brazil, Mexico, and Colombia.
+- Nubank, Associate Software Engineer (Apr 2022 to Sep 2024): Marketing & Messaging platform, Template Studio, more than 9 billion notifications per month through push, email, SMS, WhatsApp, and in-app messages.
+- Creditas, Software Engineer I (Sep 2021 to Apr 2022): Home Equity product, built the entire financing application screen, supported bug fixes across the customer pipeline. Kotlin, Spring Boot, Node.js, React, NestJS, TypeScript.
+- Creditas, Tech Intern (Jan 2021 to Sep 2021): Academy Tech full-stack training with Node.js, React, and NestJS.
+- BDS DataSolution, Backend Developer Intern (Aug 2019 to Dec 2020): risk management systems for the financial market, ASP.NET Core (C#), SQL, clean architecture, SOLID, Entity Framework Core, MySQL.
+- USIMINAS, Information Technology Intern (Sep 2018 to Jul 2019): IT infrastructure and internal systems at the Cubatão plant.
+- Tribunal de Justiça de São Paulo, Receptionist (2014): first professional experience, welcoming and assisting the public in Guarujá.
+
+## Skills
+Clojure, TypeScript, React.js, Kotlin, Spring Boot, Git, SQL, automated software testing, software observability, functional programming, microservices, Docker, Amazon Web Services, NestJS, Node.js, Datomic, REST API, C#, Python, CSS, JavaScript, Java, HTML5.
+
+## Education
+Bachelor's Degree in Information Systems, Universidade Santa Cecília (2018 to 2021). Final project graded 9.5 out of 10: a facial recognition app to support people with Alzheimer's.
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/emimuniz/
